@@ -1,0 +1,263 @@
+<script setup>
+  import whatsappIcon from 'bootstrap-icons/icons/whatsapp.svg?raw'
+  import rightArrowIcon from 'bootstrap-icons/icons/arrow-right-short.svg?raw'
+</script>
+
+<template>
+  <div id="inicio" class="d-flex align-items-center">
+    <video class="video-fondo" autoplay muted loop playsinline>
+      <source src="../../video/video-prueba.webm" type="video/webm">
+      Tu navegador no soporta videos HTML5.
+    </video>
+    <div class="container-fluid ms-0 me-auto">
+      <h2>Telas y bolsas personalizadas <br>para <span>tu negocio</span></h2>
+      <p>Fabricamos telas y bolsas personalizadas, combinando calidad, diseño y tecnología de impresión para llevar la identidad de tu negocio a cada producto.</p>
+        <a
+          class="whatsapp-quote"
+          href="https://api.whatsapp.com/send/?phone=5491134102355&text&type=phone_number&app_absent=0"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Pedí tu cotización por WhatsApp"
+        >
+          <span class="whatsapp-quote__icon" v-html="whatsappIcon" aria-hidden="true"></span>
+          <span>Pedí tu cotización</span>
+        </a>
+    </div>
+  </div>
+
+  <section id="sec-inicio">
+    <div id="bienvenida" class="container-fluid d-flex">
+      <div>
+        <h2>Bienvenidos a <strong><em>NonWoven</em></strong></h2>
+        <p>Somos tu socio estratégico en la creación de <strong>telas y bolsas de alta calidad</strong>. Como fábrica y marca especializada a producir bolsas personalizadas, pensadas no solo como un producto, sino como <strong>una herramienta de publicidad para tu negocio</strong>. Nos enorgullecemos de ser mucho más que simples fabricantes: somos tus aliados en llevar tu marca un paso más allá.</p>
+        <p>Entendemos que cada cliente es único, y por eso <strong>ofrecemos un proceso de personalización detallado y flexible</strong>.</p>
+        <RouterLink class="btn-link" to="/nosotros" exact-active-class="active">
+          Más sobre nosotros
+          <span class="link-icon" v-html="rightArrowIcon"></span>
+        </RouterLink>
+      </div>
+      <img src="../../img/preview.webp" alt="Vista Previa">
+    </div>
+
+    <div id="entradas" class="container-sm d-flex">
+      <RouterLink class="article" to="/catalogo">
+        <div class="art-image">
+          <img src="../../img/preview.webp" alt="Vista Previa">
+        </div>
+        <h3>Bolsas <span class="link-icon" v-html="rightArrowIcon"></span></h3>
+      </RouterLink>
+      <RouterLink class="article" to="/catalogo">
+        <div class="art-image">
+          <img src="../../img/preview.webp" alt="Vista Previa">
+        </div>
+        <h3>Telas <span class="link-icon" v-html="rightArrowIcon"></span></h3>
+      </RouterLink>
+    </div>
+  </section>
+</template>
+
+<style scoped>
+  #inicio {
+    padding-top: 79px;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    height: 80vh;
+  }
+  #inicio div{
+    max-width: 1000px;
+    padding-left: 3em;
+  }
+  #inicio h2{
+    color: #fff;
+    font-weight: bolder;
+    font-size: 3em;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    font-family: "Signal W01 No 4", sans-serif;
+    text-transform: uppercase;
+    margin-bottom: 0.2em;
+  }
+  #inicio h2 span{
+    font-style: italic;
+  }
+  .video-fondo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    z-index: -2;
+  }
+  #inicio::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+  }
+  #inicio .container-fluid {
+    position: relative;
+    z-index: 1;
+    max-width: 1000px;
+    color: #fff;
+  }
+
+  /* sección */
+
+  #sec-inicio #bienvenida{
+    gap: 2em;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 1300px;
+  }
+  #sec-inicio #bienvenida div{
+    max-width: 700px;
+  }
+  #sec-inicio #bienvenida img{
+    max-width: 320px;
+    max-height: 350px;
+    border-radius: 40% 60% 65% 35% / 40% 35% 65% 60%;
+    object-fit: cover;
+    box-shadow: 30px 10px 0px var(--verde-oscuro);
+    margin-right: 2em;
+  }
+  .btn-link{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    width: fit-content;
+    padding: 0.9rem 1.25rem;
+    border-radius: 999px;
+    background-color: var(--oscuro);
+    color: var(--claro);
+    font-weight: bold;
+    line-height: 1.2;
+    text-decoration: none;
+    transition: background-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+    margin-top: 1em;
+  }
+  .btn-link:hover{
+    transform: translateX(4px);
+  }
+
+  /* entradas */
+
+  #entradas{
+    max-width: 1150px;
+    margin-top: 6em;
+    gap: 1em;
+    justify-content: center;
+  }
+  #entradas .article{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    border-radius: 2em;
+    border: none;
+    box-shadow: 5px 10px 20px rgba(31, 25, 50, 0.2);
+    overflow: hidden;
+    color: inherit;
+    text-decoration: none;
+    transition: transform 160ms ease, box-shadow 160ms ease;
+    aspect-ratio: 16/9;
+    background-color: #a5a5a5;
+  }
+  #entradas .art-image{
+    position: relative;
+    align-self: center;
+  }
+  #entradas .art-image img{
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  #entradas .art-image::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, transparent 60%, #a5a5a5 100%);
+    pointer-events: none;
+  }
+  #entradas .article h3{
+    display: flex;
+    align-items: center;
+    gap: 0.1em;
+    font-size: 1.4em;
+    margin: 1em 1em 1em 0.5em;
+    font-family: "Signal W01 No 4", sans-serif;
+    color: var(--oscuro);
+    width: fit-content;
+    white-space: nowrap;
+  }
+  #entradas .article:hover{
+    transform: translateY(-4px);
+  }
+  #entradas .article:focus-visible{
+    outline-offset: 4px;
+  }
+
+  /* wsp */
+
+  .whatsapp-quote{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    width: fit-content;
+    padding: 0.9rem 1.25rem;
+    border-radius: 999px;
+    background-color: var(--wsp);
+    color: #fff;
+    font-weight: bold;
+    line-height: 1.2;
+    text-decoration: none;
+    transition: background-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+  }
+  .whatsapp-quote:hover{
+    background-color: #013220;
+    color: var(--wsp);
+    transform: translateY(-3px);
+  }
+  .whatsapp-quote:focus-visible{
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+  }
+  .whatsapp-quote__icon{
+    display: block;
+    flex: 0 0 1.65rem;
+    width: 1.65rem;
+    height: 1.65rem;
+  }
+  .whatsapp-quote__icon :deep(svg){
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+
+
+
+  @media (max-width: 767px){
+    #sec-inicio #bienvenida img{
+      display: none;
+    }
+    #inicio div{
+      padding-left: 1em !important;
+    }
+  }
+  @media (max-width: 576px){
+    #inicio h2{
+      font-size: 1.8em;
+    }
+    .catalogo-btn, .whatsapp-quote{
+      padding: 0.8rem 1rem;
+      font-size: 0.95rem;
+    }
+    #entradas{
+      flex-direction: column;
+    }
+    #entradas .article h3{
+      font-size: 1.2em;
+    }
+  }
+</style>

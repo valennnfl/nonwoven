@@ -1,0 +1,39 @@
+@import "bootstrap/scss/bootstrap";
+
+*{
+  margin: 0;
+  padding: 0;
+}
+:root{
+  --claro: #ECF0EF;
+  --oscuro: #0e161a;
+  --gris: #52525c;
+  --verde-claro: #CEF17B;
+  --verde-oscuro: #084734;
+  --wsp: #28bf60;
+}
+::selection{
+  background-color: #cef17b8e;
+}
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--verde-oscuro) #ECF0EF;
+}
+
+body{
+  background-color: var(--claro);
+  color: var(--gris);
+  font-family: "Nunito Sans", sans-serif !important;
+  overflow-x: hidden;
+}
+
+/* secciones */
+section{
+  padding: 8em 0;
+  scroll-margin-top: 120px;
+}
+
+h2, h3, h4, h5, h6{
+  color: var(--oscuro);
+  margin-bottom: 0.8em;
+}
