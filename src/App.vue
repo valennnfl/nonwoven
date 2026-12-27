@@ -13,6 +13,13 @@
 
   const route = useRoute()
 
+function toggleNavbar() {
+  const navbar = document.querySelector('#navbarNav')
+  const instancia = Collapse.getOrCreateInstance(navbar)
+
+  instancia.toggle()
+}
+
   function cerrarNavbar(event) {
     const navbar = document.querySelector('#navbarNav')
     const boton = document.querySelector('.navbar-toggler')
@@ -27,11 +34,9 @@
       }
     }
   }
-
   onMounted(() => {
     document.addEventListener('click', cerrarNavbar)
   })
-
   onUnmounted(() => {
     document.removeEventListener('click', cerrarNavbar)
   })
@@ -42,8 +47,9 @@
 
   <nav class="navbar navbar-expand-lg bg-body-tertiary">
     <div class="container-fluid">
-      <h1>NonWoven - Fábrica de Bolsas</h1>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <h1>NonWoven</h1>
+      <button class="navbar-toggler" type="button" @click="toggleNavbar"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
@@ -76,7 +82,7 @@
   <a
     v-if="route.path !== '/'"
     class="whatsapp-quote"
-    href="https://api.whatsapp.com/send/?phone=5491134102355&text&type=phone_number&app_absent=0"
+    href="https://api.whatsapp.com/send/?phone=5491150518962&text=Hola%21+Quisiera+informaci%C3%B3n&type=phone_number&app_absent=0"
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Pedí tu cotización por WhatsApp"
@@ -105,7 +111,10 @@
         <h3>Domicilio</h3>
         <p>Alexander Fleming 2432, B1605 Munro, Provincia de Buenos Aires</p>
         <h3>Emails</h3>
-        <p>info@nonwoven.com.ar <br>ventas@nonwoven.com.ar</p>
+        <ul>
+          <li>info@nonwoven.com.ar</li>
+          <li>ventas@nonwoven.com.ar</li>
+        </ul>
       </div>
       <div class="col mb-3">
         <h3>Redes Sociales</h3>
@@ -142,15 +151,27 @@
   nav.bg-body-tertiary {
       background-color: transparent !important;
   }
+  nav.bg-body-tertiary::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
+  }
   nav .container-fluid{
-      background-color: var(--claro) !important;
-      box-shadow: 0 10px 25px rgba(31, 25, 50, 0.3);
-      /* backdrop-filter: blur(10px); */
-      width: 100%;
-      max-width: 1500px;
-      margin: 0 auto;
-      border-radius: 40px;
-      padding: 8px 25px;
+    position: relative;
+    z-index: 1;
+    background-color: var(--claro) !important;
+    box-shadow: 0 0px 20px rgba(31, 25, 50, 0.2);
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    border-radius: 35px;
+    padding: 8px 25px;
   }
   #navbarNav ul{
     gap: 0.5em;
@@ -303,8 +324,6 @@
       transition: background-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
   }
   .whatsapp-quote:hover{
-      background-color: #013220;
-      color: var(--wsp);
       transform: translateY(-4px);
   }
   .whatsapp-quote:focus-visible{
@@ -324,12 +343,21 @@
   }
 
   @media (max-width: 991px){
+    #navbarNav{
+      margin: 1em 0 0.5em;
+    }
     #navbarNav .nav-item{
       display: flex;
       justify-content: flex-end;
     }
     #navbarNav a{
+      width: 100%;
+      justify-content: end;
+      padding-right: 20px;
       margin: 0;
+    }
+    #navbarNav span{
+      order: 2;
     }
   }
 

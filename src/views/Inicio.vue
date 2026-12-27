@@ -1,6 +1,7 @@
 <script setup>
   import whatsappIcon from 'bootstrap-icons/icons/whatsapp.svg?raw'
   import rightArrowIcon from 'bootstrap-icons/icons/arrow-right-short.svg?raw'
+  import { intro } from '../intro.js'
 </script>
 
 <template>
@@ -14,7 +15,7 @@
       <p>Fabricamos telas y bolsas personalizadas, combinando calidad, diseño y tecnología de impresión para llevar la identidad de tu negocio a cada producto.</p>
         <a
           class="whatsapp-quote"
-          href="https://api.whatsapp.com/send/?phone=5491134102355&text&type=phone_number&app_absent=0"
+          href="https://api.whatsapp.com/send/?phone=5491150518962&text=Hola%21+Quisiera+informaci%C3%B3n&type=phone_number&app_absent=0"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Pedí tu cotización por WhatsApp"
@@ -29,8 +30,7 @@
     <div id="bienvenida" class="container-fluid d-flex">
       <div>
         <h2>Bienvenidos a <strong><em>NonWoven</em></strong></h2>
-        <p>Somos tu socio estratégico en la creación de <strong>telas y bolsas de alta calidad</strong>. Como fábrica y marca especializada a producir bolsas personalizadas, pensadas no solo como un producto, sino como <strong>una herramienta de publicidad para tu negocio</strong>. Nos enorgullecemos de ser mucho más que simples fabricantes: somos tus aliados en llevar tu marca un paso más allá.</p>
-        <p>Entendemos que cada cliente es único, y por eso <strong>ofrecemos un proceso de personalización detallado y flexible</strong>.</p>
+        <div v-html="intro"></div>
         <RouterLink class="btn-link" to="/nosotros" exact-active-class="active">
           Más sobre nosotros
           <span class="link-icon" v-html="rightArrowIcon"></span>
@@ -214,8 +214,6 @@
     transition: background-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
   }
   .whatsapp-quote:hover{
-    background-color: #013220;
-    color: var(--wsp);
     transform: translateY(-3px);
   }
   .whatsapp-quote:focus-visible{
