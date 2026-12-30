@@ -31,6 +31,14 @@ function cerrarNavbarAlSeleccionar() {
   Collapse.getInstance(navbar)?.hide()
 }
 
+function seleccionarSeccion(path) {
+  cerrarNavbarAlSeleccionar()
+
+  if (route.path === path) {
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+}
+
   function cerrarNavbar(event) {
     const navbar = document.querySelector('#navbarNav')
     const boton = document.querySelector('.navbar-toggler')
@@ -66,19 +74,19 @@ function cerrarNavbarAlSeleccionar() {
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/" exact-active-class="active" @click="cerrarNavbarAlSeleccionar">
+            <RouterLink class="nav-link" to="/" exact-active-class="active" @click="seleccionarSeccion('/')">
               <span v-if="route.path === '/'" class="nav-link-icon" v-html="houseIcon" aria-hidden="true"></span>
               Inicio
             </RouterLink>
           </li>
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/catalogo" exact-active-class="active" @click="cerrarNavbarAlSeleccionar">
+            <RouterLink class="nav-link" to="/catalogo" exact-active-class="active" @click="seleccionarSeccion('/catalogo')">
               <span v-if="esCatalogo" class="nav-link-icon" v-html="bagIcon" aria-hidden="true"></span>
               Nuestro Catálogo
             </RouterLink>
           </li>
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/nosotros" exact-active-class="active" @click="cerrarNavbarAlSeleccionar">
+            <RouterLink class="nav-link" to="/nosotros" exact-active-class="active" @click="seleccionarSeccion('/nosotros')">
               <span v-if="route.path === '/nosotros'" class="nav-link-icon" v-html="peopleIcon" aria-hidden="true"></span>
               Sobre Nosotros
             </RouterLink>
