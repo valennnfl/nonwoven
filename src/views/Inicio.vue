@@ -11,8 +11,8 @@
       Tu navegador no soporta videos HTML5.
     </video>
     <div class="container-fluid ms-0 me-auto">
-      <h2>Telas y bolsas personalizadas <br>para <span>tu negocio</span></h2>
-      <p>Fabricamos telas y bolsas personalizadas, combinando calidad, diseño y tecnología de impresión para llevar la identidad de tu negocio a cada producto.</p>
+      <h2>Bolsas personalizadas <br>para <span>tu negocio</span></h2>
+      <p>Fabricamos bolsas personalizadas de tela TNT, combinando calidad, diseño y tecnología de impresión para llevar la identidad de tu negocio a cada producto.</p>
         <a
           class="whatsapp-quote"
           href="https://api.whatsapp.com/send/?phone=5491150518962&text=Hola%21+Quisiera+informaci%C3%B3n&type=phone_number&app_absent=0"
@@ -40,15 +40,17 @@
     </div>
 
     <div id="entradas" class="container-sm d-flex">
-      <RouterLink class="article" to="/catalogo">
+      <RouterLink class="entrada" to="/catalogo">
         <div class="art-image">
-          <img src="../../img/preview.webp" alt="Vista Previa">
+          <img src="../../img/bolsas-fondo.png" alt="Bolsas">
+          <img class="art-image__blur" src="../../img/bolsas-fondo.png" alt="" aria-hidden="true">
         </div>
         <h3>Bolsas <span class="link-icon" v-html="rightArrowIcon"></span></h3>
       </RouterLink>
-      <RouterLink class="article" to="/catalogo">
+      <RouterLink class="entrada" to="/catalogo/#telas">
         <div class="art-image">
-          <img src="../../img/preview.webp" alt="Vista Previa">
+          <img src="../../img/telas-fondo.png" alt="Telas">
+          <img class="art-image__blur" src="../../img/telas-fondo.png" alt="" aria-hidden="true">
         </div>
         <h3>Telas <span class="link-icon" v-html="rightArrowIcon"></span></h3>
       </RouterLink>
@@ -115,12 +117,12 @@
     max-width: 700px;
   }
   #sec-inicio #bienvenida img{
-    max-width: 320px;
     max-height: 350px;
     border-radius: 40% 60% 65% 35% / 40% 35% 65% 60%;
     object-fit: cover;
     box-shadow: 30px 10px 0px var(--verde-oscuro);
     margin-right: 2em;
+    aspect-ratio: 1/1;
   }
   .btn-link{
     display: inline-flex;
@@ -149,10 +151,13 @@
     gap: 1em;
     justify-content: center;
   }
-  #entradas .article{
+  #entradas .entrada{
+    position: relative;
     display: flex;
-    flex-direction: row;
     align-items: flex-end;
+    justify-content: flex-end;
+    flex: 1 1 0;
+    min-width: 0;
     border-radius: 2em;
     border: none;
     box-shadow: 5px 10px 20px rgba(31, 25, 50, 0.2);
@@ -160,40 +165,59 @@
     color: inherit;
     text-decoration: none;
     transition: transform 160ms ease, box-shadow 160ms ease;
-    aspect-ratio: 16/9;
-    background-color: #a5a5a5;
+    aspect-ratio: 1/0.5;
   }
   #entradas .art-image{
-    position: relative;
-    align-self: center;
+    position: absolute;
+    inset: 0;
+    z-index: 0;
   }
   #entradas .art-image img{
     display: block;
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
   }
-  #entradas .art-image::after{
-    content: "";
+  #entradas .art-image > img:first-child{
+    filter: brightness(0.75);
+    transition: filter 160ms ease, transform 160ms ease;
+  }
+  #entradas .art-image .art-image__blur{
     position: absolute;
-    inset: 0;
-    background: linear-gradient(to right, transparent 60%, #a5a5a5 100%);
+    inset: -12px;
+    width: calc(100% + 24px);
+    height: calc(100% + 24px);
+    filter: blur(20px) brightness(0.75);
+    transition: filter 160ms ease, transform 160ms ease;
+    mask-image: linear-gradient(to top, #000 0%, transparent 55%);
+    -webkit-mask-image: linear-gradient(to top, #000 0%, transparent 55%);
     pointer-events: none;
   }
-  #entradas .article h3{
+  #entradas .entrada h3{
+    position: relative;
+    z-index: 1;
     display: flex;
     align-items: center;
     gap: 0.1em;
-    font-size: 1.4em;
-    margin: 1em 1em 1em 0.5em;
-    font-family: "Signal W01 No 4", sans-serif;
-    color: var(--oscuro);
+    font-size: 1.8em;
+    margin: 1em 1em 0.5em;
+    /* font-family: "Signal W01 No 4", sans-serif; */
+    color: #fff;
     width: fit-content;
     white-space: nowrap;
   }
-  #entradas .article:hover{
+  /* #entradas .entrada:hover{
     transform: translateY(-4px);
+  } */
+  #entradas .entrada:hover .art-image > img:first-child{
+    filter: brightness(1);
+    transform: scale(105%);
   }
-  #entradas .article:focus-visible{
+  #entradas .entrada:hover .art-image .art-image__blur{
+    filter: blur(20px) brightness(1);
+    transform: scale(105%);
+  }
+  #entradas .entrada:focus-visible{
     outline-offset: 4px;
   }
 
@@ -242,8 +266,14 @@
     #inicio div{
       padding-left: 1em !important;
     }
+    #entradas{
+      margin-top: 3em;
+    }
   }
   @media (max-width: 576px){
+    #inicio{
+      height: 50vh;
+    }
     #inicio h2{
       font-size: 1.8em;
     }
@@ -254,7 +284,12 @@
     #entradas{
       flex-direction: column;
     }
-    #entradas .article h3{
+    #entradas .entrada{
+      flex: none;
+      width: 100%;
+      margin: 0 auto;
+    }
+    #entradas .entrada h3{
       font-size: 1.2em;
     }
   }

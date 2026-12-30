@@ -44,85 +44,85 @@
 
   <div class="carrusel">
     <div class="grupo">
-      <div class="bolsa"><img src="../../img/bolsas/apoderadas-de-la-moda.webp" alt="Apoderadas de la Moda"></div>
-      <div class="bolsa"><img src="../../img/bolsas/bebidas-nort.webp" alt="Bebidas Nort"></div>
-      <div class="bolsa"><img src="../../img/bolsas/bruna.webp" alt="Bruna Intimates"></div>
-      <div class="bolsa"><img src="../../img/bolsas/caramelo.webp" alt="Caramelo"></div>
-      <div class="bolsa"><img src="../../img/bolsas/casta-diva.webp" alt="Casta Diva"></div>
-      <div class="bolsa"><img src="../../img/bolsas/dietetica-gourmet.webp" alt="Dietetica Gourmet"></div>
-      <div class="bolsa"><img src="../../img/bolsas/dodero.webp" alt="Dodero Smart Logistics"></div>
-      <div class="bolsa"><img src="../../img/bolsas/dulce-maria.webp" alt="Dulce Maria"></div>
-      <div class="bolsa"><img src="../../img/bolsas/el-canario.webp" alt="El Canario"></div>
-      <div class="bolsa"><img src="../../img/bolsas/el-leno.webp" alt="El Leño"></div>
-      <div class="bolsa"><img src="../../img/bolsas/emilia.webp" alt="Emilia Calzados"></div>
-      <div class="bolsa"><img src="../../img/bolsas/essentia.webp" alt="Essentia"></div>
-      <div class="bolsa"><img src="../../img/bolsas/estate-pibes.webp" alt="Estate Pibes"></div>
-      <div class="bolsa"><img src="../../img/bolsas/fe.webp" alt="Fe"></div>
-      <div class="bolsa"><img src="../../img/bolsas/gemma-del-valle.webp" alt="Gemma del Valle"></div>
-      <div class="bolsa"><img src="../../img/bolsas/gig.webp" alt="GIG"></div>
-      <div class="bolsa"><img src="../../img/bolsas/ikebau.webp" alt="Ikebau"></div>
-      <div class="bolsa"><img src="../../img/bolsas/jaguar.webp" alt="Jaguar"></div>
-      <div class="bolsa"><img src="../../img/bolsas/kosleno.webp" alt="Kosleño"></div>
-      <div class="bolsa"><img src="../../img/bolsas/lera.webp" alt="Lera - Lava Autos"></div>
-      <div class="bolsa"><img src="../../img/bolsas/lolo-pens.webp" alt="Lolo Pens"></div>
-      <div class="bolsa"><img src="../../img/bolsas/mi-gustito.webp" alt="Mi Gustito Fashion"></div>
-      <div class="bolsa"><img src="../../img/bolsas/michu.webp" alt="Michu"></div>
-      <div class="bolsa"><img src="../../img/bolsas/mime.webp" alt="Mimé"></div>
-      <div class="bolsa"><img src="../../img/bolsas/mina-velas.webp" alt="Miña Velas"></div>
-      <div class="bolsa"><img src="../../img/bolsas/off.webp" alt="OFF Defense"></div>
-      <div class="bolsa"><img src="../../img/bolsas/origen.webp" alt="Origen Carteras"></div>
-      <div class="bolsa"><img src="../../img/bolsas/oro-azteca.webp" alt="Oro Azteca"></div>
-      <div class="bolsa"><img src="../../img/bolsas/pancha.webp" alt="Pancha & Co."></div>
-      <div class="bolsa"><img src="../../img/bolsas/pelba.webp" alt="Pelba"></div>
-      <div class="bolsa"><img src="../../img/bolsas/pequeno-mundo.webp" alt="Pequeño Mundo"></div>
-      <div class="bolsa"><img src="../../img/bolsas/ranvage.webp" alt="Ranvage"></div>
-      <div class="bolsa"><img src="../../img/bolsas/rose-in-black.webp" alt="Rose in Black"></div>
-      <div class="bolsa"><img src="../../img/bolsas/street-code.webp" alt="Street Cide"></div>
-      <div class="bolsa"><img src="../../img/bolsas/tres-b.webp" alt="Tres B"></div>
-      <div class="bolsa"><img src="../../img/bolsas/tucson.webp" alt="Tucson Indumentaria"></div>
-      <div class="bolsa"><img src="../../img/bolsas/urban-industry.webp" alt="Urban Industry"></div>
-      <div class="bolsa"><img src="../../img/bolsas/viandas-cook.webp" alt="Viandas Cook"></div>
+      <div class="bolsa"><img src="../../img/clientes/apoderadas-de-la-moda.webp" alt="Apoderadas de la Moda"></div>
+      <div class="bolsa"><img src="../../img/clientes/bebidas-nort.webp" alt="Bebidas Nort"></div>
+      <div class="bolsa"><img src="../../img/clientes/bruna.webp" alt="Bruna Intimates"></div>
+      <div class="bolsa"><img src="../../img/clientes/caramelo.webp" alt="Caramelo"></div>
+      <div class="bolsa"><img src="../../img/clientes/casta-diva.webp" alt="Casta Diva"></div>
+      <div class="bolsa"><img src="../../img/clientes/dietetica-gourmet.webp" alt="Dietetica Gourmet"></div>
+      <div class="bolsa"><img src="../../img/clientes/dodero.webp" alt="Dodero Smart Logistics"></div>
+      <div class="bolsa"><img src="../../img/clientes/dulce-maria.webp" alt="Dulce Maria"></div>
+      <div class="bolsa"><img src="../../img/clientes/el-canario.webp" alt="El Canario"></div>
+      <div class="bolsa"><img src="../../img/clientes/el-leno.webp" alt="El Leño"></div>
+      <div class="bolsa"><img src="../../img/clientes/emilia.webp" alt="Emilia Calzados"></div>
+      <div class="bolsa"><img src="../../img/clientes/essentia.webp" alt="Essentia"></div>
+      <div class="bolsa"><img src="../../img/clientes/estate-pibes.webp" alt="Estate Pibes"></div>
+      <div class="bolsa"><img src="../../img/clientes/fe.webp" alt="Fe"></div>
+      <div class="bolsa"><img src="../../img/clientes/gemma-del-valle.webp" alt="Gemma del Valle"></div>
+      <div class="bolsa"><img src="../../img/clientes/gig.webp" alt="GIG"></div>
+      <div class="bolsa"><img src="../../img/clientes/ikebau.webp" alt="Ikebau"></div>
+      <div class="bolsa"><img src="../../img/clientes/jaguar.webp" alt="Jaguar"></div>
+      <div class="bolsa"><img src="../../img/clientes/kosleno.webp" alt="Kosleño"></div>
+      <div class="bolsa"><img src="../../img/clientes/lera.webp" alt="Lera - Lava Autos"></div>
+      <div class="bolsa"><img src="../../img/clientes/lolo-pens.webp" alt="Lolo Pens"></div>
+      <div class="bolsa"><img src="../../img/clientes/mi-gustito.webp" alt="Mi Gustito Fashion"></div>
+      <div class="bolsa"><img src="../../img/clientes/michu.webp" alt="Michu"></div>
+      <div class="bolsa"><img src="../../img/clientes/mime.webp" alt="Mimé"></div>
+      <div class="bolsa"><img src="../../img/clientes/mina-velas.webp" alt="Miña Velas"></div>
+      <div class="bolsa"><img src="../../img/clientes/off.webp" alt="OFF Defense"></div>
+      <div class="bolsa"><img src="../../img/clientes/origen.webp" alt="Origen Carteras"></div>
+      <div class="bolsa"><img src="../../img/clientes/oro-azteca.webp" alt="Oro Azteca"></div>
+      <div class="bolsa"><img src="../../img/clientes/pancha.webp" alt="Pancha & Co."></div>
+      <div class="bolsa"><img src="../../img/clientes/pelba.webp" alt="Pelba"></div>
+      <div class="bolsa"><img src="../../img/clientes/pequeno-mundo.webp" alt="Pequeño Mundo"></div>
+      <div class="bolsa"><img src="../../img/clientes/ranvage.webp" alt="Ranvage"></div>
+      <div class="bolsa"><img src="../../img/clientes/rose-in-black.webp" alt="Rose in Black"></div>
+      <div class="bolsa"><img src="../../img/clientes/street-code.webp" alt="Street Cide"></div>
+      <div class="bolsa"><img src="../../img/clientes/tres-b.webp" alt="Tres B"></div>
+      <div class="bolsa"><img src="../../img/clientes/tucson.webp" alt="Tucson Indumentaria"></div>
+      <div class="bolsa"><img src="../../img/clientes/urban-industry.webp" alt="Urban Industry"></div>
+      <div class="bolsa"><img src="../../img/clientes/viandas-cook.webp" alt="Viandas Cook"></div>
     </div>
 
     <div aria-hidden class="grupo">
-      <div class="bolsa"><img src="../../img/bolsas/apoderadas-de-la-moda.webp" alt="Apoderadas de la Moda"></div>
-      <div class="bolsa"><img src="../../img/bolsas/bebidas-nort.webp" alt="Bebidas Nort"></div>
-      <div class="bolsa"><img src="../../img/bolsas/bruna.webp" alt="Bruna Intimates"></div>
-      <div class="bolsa"><img src="../../img/bolsas/caramelo.webp" alt="Caramelo"></div>
-      <div class="bolsa"><img src="../../img/bolsas/casta-diva.webp" alt="Casta Diva"></div>
-      <div class="bolsa"><img src="../../img/bolsas/dietetica-gourmet.webp" alt="Dietetica Gourmet"></div>
-      <div class="bolsa"><img src="../../img/bolsas/dodero.webp" alt="Dodero Smart Logistics"></div>
-      <div class="bolsa"><img src="../../img/bolsas/dulce-maria.webp" alt="Dulce Maria"></div>
-      <div class="bolsa"><img src="../../img/bolsas/el-canario.webp" alt="El Canario"></div>
-      <div class="bolsa"><img src="../../img/bolsas/el-leno.webp" alt="El Leño"></div>
-      <div class="bolsa"><img src="../../img/bolsas/emilia.webp" alt="Emilia Calzados"></div>
-      <div class="bolsa"><img src="../../img/bolsas/essentia.webp" alt="Essentia"></div>
-      <div class="bolsa"><img src="../../img/bolsas/estate-pibes.webp" alt="Estate Pibes"></div>
-      <div class="bolsa"><img src="../../img/bolsas/fe.webp" alt="Fe"></div>
-      <div class="bolsa"><img src="../../img/bolsas/gemma-del-valle.webp" alt="Gemma del Valle"></div>
-      <div class="bolsa"><img src="../../img/bolsas/gig.webp" alt="GIG"></div>
-      <div class="bolsa"><img src="../../img/bolsas/ikebau.webp" alt="Ikebau"></div>
-      <div class="bolsa"><img src="../../img/bolsas/jaguar.webp" alt="Jaguar"></div>
-      <div class="bolsa"><img src="../../img/bolsas/kosleno.webp" alt="Kosleño"></div>
-      <div class="bolsa"><img src="../../img/bolsas/lera.webp" alt="Lera - Lava Autos"></div>
-      <div class="bolsa"><img src="../../img/bolsas/lolo-pens.webp" alt="Lolo Pens"></div>
-      <div class="bolsa"><img src="../../img/bolsas/mi-gustito.webp" alt="Mi Gustito Fashion"></div>
-      <div class="bolsa"><img src="../../img/bolsas/michu.webp" alt="Michu"></div>
-      <div class="bolsa"><img src="../../img/bolsas/mime.webp" alt="Mimé"></div>
-      <div class="bolsa"><img src="../../img/bolsas/mina-velas.webp" alt="Miña Velas"></div>
-      <div class="bolsa"><img src="../../img/bolsas/off.webp" alt="OFF Defense"></div>
-      <div class="bolsa"><img src="../../img/bolsas/origen.webp" alt="Origen Carteras"></div>
-      <div class="bolsa"><img src="../../img/bolsas/oro-azteca.webp" alt="Oro Azteca"></div>
-      <div class="bolsa"><img src="../../img/bolsas/pancha.webp" alt="Pancha & Co."></div>
-      <div class="bolsa"><img src="../../img/bolsas/pelba.webp" alt="Pelba"></div>
-      <div class="bolsa"><img src="../../img/bolsas/pequeno-mundo.webp" alt="Pequeño Mundo"></div>
-      <div class="bolsa"><img src="../../img/bolsas/ranvage.webp" alt="Ranvage"></div>
-      <div class="bolsa"><img src="../../img/bolsas/rose-in-black.webp" alt="Rose in Black"></div>
-      <div class="bolsa"><img src="../../img/bolsas/street-code.webp" alt="Street Cide"></div>
-      <div class="bolsa"><img src="../../img/bolsas/tres-b.webp" alt="Tres B"></div>
-      <div class="bolsa"><img src="../../img/bolsas/tucson.webp" alt="Tucson Indumentaria"></div>
-      <div class="bolsa"><img src="../../img/bolsas/urban-industry.webp" alt="Urban Industry"></div>
-      <div class="bolsa"><img src="../../img/bolsas/viandas-cook.webp" alt="Viandas Cook"></div>
+      <div class="bolsa"><img src="../../img/clientes/apoderadas-de-la-moda.webp" alt="Apoderadas de la Moda"></div>
+      <div class="bolsa"><img src="../../img/clientes/bebidas-nort.webp" alt="Bebidas Nort"></div>
+      <div class="bolsa"><img src="../../img/clientes/bruna.webp" alt="Bruna Intimates"></div>
+      <div class="bolsa"><img src="../../img/clientes/caramelo.webp" alt="Caramelo"></div>
+      <div class="bolsa"><img src="../../img/clientes/casta-diva.webp" alt="Casta Diva"></div>
+      <div class="bolsa"><img src="../../img/clientes/dietetica-gourmet.webp" alt="Dietetica Gourmet"></div>
+      <div class="bolsa"><img src="../../img/clientes/dodero.webp" alt="Dodero Smart Logistics"></div>
+      <div class="bolsa"><img src="../../img/clientes/dulce-maria.webp" alt="Dulce Maria"></div>
+      <div class="bolsa"><img src="../../img/clientes/el-canario.webp" alt="El Canario"></div>
+      <div class="bolsa"><img src="../../img/clientes/el-leno.webp" alt="El Leño"></div>
+      <div class="bolsa"><img src="../../img/clientes/emilia.webp" alt="Emilia Calzados"></div>
+      <div class="bolsa"><img src="../../img/clientes/essentia.webp" alt="Essentia"></div>
+      <div class="bolsa"><img src="../../img/clientes/estate-pibes.webp" alt="Estate Pibes"></div>
+      <div class="bolsa"><img src="../../img/clientes/fe.webp" alt="Fe"></div>
+      <div class="bolsa"><img src="../../img/clientes/gemma-del-valle.webp" alt="Gemma del Valle"></div>
+      <div class="bolsa"><img src="../../img/clientes/gig.webp" alt="GIG"></div>
+      <div class="bolsa"><img src="../../img/clientes/ikebau.webp" alt="Ikebau"></div>
+      <div class="bolsa"><img src="../../img/clientes/jaguar.webp" alt="Jaguar"></div>
+      <div class="bolsa"><img src="../../img/clientes/kosleno.webp" alt="Kosleño"></div>
+      <div class="bolsa"><img src="../../img/clientes/lera.webp" alt="Lera - Lava Autos"></div>
+      <div class="bolsa"><img src="../../img/clientes/lolo-pens.webp" alt="Lolo Pens"></div>
+      <div class="bolsa"><img src="../../img/clientes/mi-gustito.webp" alt="Mi Gustito Fashion"></div>
+      <div class="bolsa"><img src="../../img/clientes/michu.webp" alt="Michu"></div>
+      <div class="bolsa"><img src="../../img/clientes/mime.webp" alt="Mimé"></div>
+      <div class="bolsa"><img src="../../img/clientes/mina-velas.webp" alt="Miña Velas"></div>
+      <div class="bolsa"><img src="../../img/clientes/off.webp" alt="OFF Defense"></div>
+      <div class="bolsa"><img src="../../img/clientes/origen.webp" alt="Origen Carteras"></div>
+      <div class="bolsa"><img src="../../img/clientes/oro-azteca.webp" alt="Oro Azteca"></div>
+      <div class="bolsa"><img src="../../img/clientes/pancha.webp" alt="Pancha & Co."></div>
+      <div class="bolsa"><img src="../../img/clientes/pelba.webp" alt="Pelba"></div>
+      <div class="bolsa"><img src="../../img/clientes/pequeno-mundo.webp" alt="Pequeño Mundo"></div>
+      <div class="bolsa"><img src="../../img/clientes/ranvage.webp" alt="Ranvage"></div>
+      <div class="bolsa"><img src="../../img/clientes/rose-in-black.webp" alt="Rose in Black"></div>
+      <div class="bolsa"><img src="../../img/clientes/street-code.webp" alt="Street Cide"></div>
+      <div class="bolsa"><img src="../../img/clientes/tres-b.webp" alt="Tres B"></div>
+      <div class="bolsa"><img src="../../img/clientes/tucson.webp" alt="Tucson Indumentaria"></div>
+      <div class="bolsa"><img src="../../img/clientes/urban-industry.webp" alt="Urban Industry"></div>
+      <div class="bolsa"><img src="../../img/clientes/viandas-cook.webp" alt="Viandas Cook"></div>
     </div>
   </div>
 
@@ -185,16 +185,13 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: .4em;
     animation: spin 25s infinite linear;
-    padding-right: .4em;
   }
   .bolsa img{
     flex: 0 0 5em;
     max-height: 20em;
     padding: .4em;
     align-content: center;
-    border-radius: 1em;
   }
   @keyframes spin{
     from {translate: 0;}
@@ -202,10 +199,6 @@
   }
 
   @media (max-width: 1100px){
-    .grupo{
-      gap: .2em;
-      padding-right: .2em;
-    }
     .bolsa img{
       max-height: 15em;
       padding: .2em;
@@ -218,13 +211,16 @@
       gap: 0;
     }
     .compromisos h3{
-      margin-bottom: -0.1em;
+      margin-bottom: 0em;
+    }
+    .comp-icon{
+      width: 20px;
+      height: 20px;
     }
   }
   @media (max-width: 576px){
     .bolsa img{
-      max-height: 8em;
-      border-radius: .5em;
+      max-height: 10em;
     }
   }
 </style>

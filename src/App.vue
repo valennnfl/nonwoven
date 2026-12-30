@@ -1,5 +1,6 @@
 <script setup>
   import { useRoute } from 'vue-router'
+  import { computed, onMounted, onUnmounted } from 'vue'
 
   import houseIcon from 'bootstrap-icons/icons/house-fill.svg?raw'
   import bagIcon from 'bootstrap-icons/icons/bag-fill.svg?raw'
@@ -8,16 +9,26 @@
   import facebookIcon from 'bootstrap-icons/icons/facebook.svg?raw'
   import instagramIcon from 'bootstrap-icons/icons/instagram.svg?raw'
   import tiktokIcon from 'bootstrap-icons/icons/tiktok.svg?raw'
-  import { onMounted, onUnmounted } from 'vue';
   import { Collapse } from 'bootstrap'
 
   const route = useRoute()
+  const esCatalogo = computed(() => route.matched.some(record => record.path === '/catalogo'))
 
 function toggleNavbar() {
   const navbar = document.querySelector('#navbarNav')
   const instancia = Collapse.getOrCreateInstance(navbar)
 
   instancia.toggle()
+}
+
+function cerrarNavbarAlSeleccionar() {
+  if (!window.matchMedia('(max-width: 991.98px)').matches) return
+
+  const navbar = document.querySelector('#navbarNav')
+
+  if (!navbar?.classList.contains('show')) return
+
+  Collapse.getInstance(navbar)?.hide()
 }
 
   function cerrarNavbar(event) {
@@ -55,19 +66,19 @@ function toggleNavbar() {
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/" exact-active-class="active">
+            <RouterLink class="nav-link" to="/" exact-active-class="active" @click="cerrarNavbarAlSeleccionar">
               <span v-if="route.path === '/'" class="nav-link-icon" v-html="houseIcon" aria-hidden="true"></span>
               Inicio
             </RouterLink>
           </li>
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/catalogo" exact-active-class="active">
-              <span v-if="route.path === '/catalogo'" class="nav-link-icon" v-html="bagIcon" aria-hidden="true"></span>
+            <RouterLink class="nav-link" to="/catalogo" exact-active-class="active" @click="cerrarNavbarAlSeleccionar">
+              <span v-if="esCatalogo" class="nav-link-icon" v-html="bagIcon" aria-hidden="true"></span>
               Nuestro Catálogo
             </RouterLink>
           </li>
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/nosotros" exact-active-class="active">
+            <RouterLink class="nav-link" to="/nosotros" exact-active-class="active" @click="cerrarNavbarAlSeleccionar">
               <span v-if="route.path === '/nosotros'" class="nav-link-icon" v-html="peopleIcon" aria-hidden="true"></span>
               Sobre Nosotros
             </RouterLink>
@@ -150,6 +161,7 @@ function toggleNavbar() {
   }
   nav.bg-body-tertiary {
       background-color: transparent !important;
+      padding: 12px .5em;
   }
   nav.bg-body-tertiary::before {
     content: "";
@@ -171,7 +183,8 @@ function toggleNavbar() {
     max-width: 1500px;
     margin: 0 auto;
     border-radius: 35px;
-    padding: 8px 25px;
+    padding: 4px 25px;
+    min-height: 60px;
   }
   #navbarNav ul{
     gap: 0.5em;
@@ -212,11 +225,11 @@ function toggleNavbar() {
   nav h1 {
       font-size: 0;
       position: relative;
-      width: 160px;
-      height: 50px;
+      width: 150px;
+      height: 45px;
       background-image: url(/img/nonwoven.png);
       background-repeat: no-repeat;
-      background-size: 90%;
+      background-size: 85%;
       background-position: center;
       margin: 0;
   }
@@ -343,8 +356,11 @@ function toggleNavbar() {
   }
 
   @media (max-width: 991px){
-    #navbarNav{
-      margin: 1em 0 0.5em;
+    #navbarNav li:first-child{
+      margin: 1em 0 0;
+    }
+    nav .container-fluid{
+      padding: 8px 25px;
     }
     #navbarNav .nav-item{
       display: flex;
