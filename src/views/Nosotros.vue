@@ -7,39 +7,46 @@
 </script>
 
 <template>
+  <div class="banner">
+    <h2>Nosotros</h2>
+  </div>
+
   <section id="sec-nosotros" class="container-md">
     <div class="quienes-somos">
-      <h2>¿Quiénes somos?</h2>
+      <h3>¿Quiénes somos?</h3>
       <div v-html="intro"></div>
     </div>
 
-    <h2>Nuestro compromiso:</h2>
-    <div>
-      <div class="compromisos">
-        <h3><span class="comp-icon" v-html="bagCheck"></span>Calidad Premium</h3>
+    <h3>Nuestro compromiso:</h3>
+    <div class="compromisos">
+      <article>
+        <h4><span class="comp-icon" v-html="bagCheck"></span>Calidad Premium</h4>
+        <hr>
         <p>En <em>NonWoven</em>, <strong>la calidad es nuestro sello distintivo</strong>. Cada bolsa que producimos se confecciona con atención a los detalles, asegurando un acabado premium que nuestros clientes pueden sentir y ver.</p>
-      </div>
-      <div class="compromisos">
-        <h3><span class="comp-icon" v-html="bagPlus"></span>Variedad y Flexibilidad</h3>
+      </article>
+      <article>
+        <h4><span class="comp-icon" v-html="bagPlus"></span>Variedad y Flexibilidad</h4>
+        <hr>
         <p>Ofrecemos una <strong>amplia variedad de tamaños y estilos</strong>, desde bolsas estándar hasta pedidos personalizados, permitiendo mezclar diferentes medidas y colores según las necesidades de cada cliente. Además, nuestra capacidad de producción nos permite manejar tanto pedidos pequeños como grandes volúmenes sin sacrificar la excelencia.</p>
-      </div>
-      <div class="compromisos">
-        <h3><span class="comp-icon" v-html="bagHeart"></span>Personalización Única</h3>
+      </article>
+      <article>
+        <h4><span class="comp-icon" v-html="bagHeart"></span>Personalización Única</h4>
+        <hr>
         <p>Contamos con un <strong>área de diseño, e impresión especializados en serigrafía y flexográfigrafía propia</strong>, equipada con la última tecnología que nos permite lograr <strong>impresiones de máxima calidad</strong>, adaptadas a las necesidades y la identidad visual de cada cliente.</p>
-      </div>
+      </article>
     </div>
 
     <div>
-      <h2>Historia</h2>
+      <h3>Historia</h3>
       <p>Somos una empresa con más de <strong>22 años de experiencia</strong> en diseño, impresión serigráfica, impresión flexográfica y fabricación de bolsas con tela TNT tela no tejida , selladas por ultrasonído, destacándonos por nuestro excelente servicio y la alta calidad de nuestros productos. En nuestra fábrica, valoramos y respetamos profundamente nuestra cultura de trabajo, ya que la consideramos fundamental para mantener los estándares de excelencia que nos caracterizan. Estamos comprometidos con satisfacer las necesidades de nuestros clientes y en seguir innovando.</p>
     </div>
     
     <div>
-      <h2>¿Por qué elegirnos?</h2>
+      <h3>¿Por qué elegirnos?</h3>
       <p>Pensamos cada bolsa como una extensión operativa de tu negocio, no como un simple empaque descartable. Definimos medidas, resistencia y sistemas de impresión a medida para que el producto aguante el traslado diario, mantenga la nitidez del diseño y <strong>multiplique el alcance de tu marca</strong> en cada punto de contacto, desde el mostrador hasta la próxima compra.</p>
     </div>
 
-    <h2>Quienes confían en nosotros</h2>
+    <h3>Quienes confían en nosotros</h3>
   </section>
 
   <div class="carrusel">
@@ -129,29 +136,45 @@
 </template>
 
 <style scoped>
+  .banner::before{
+    background: url(../../img/preview.webp) center center / cover no-repeat;
+  }
+
   #sec-nosotros{
     padding-bottom: 0;
   }
   #sec-nosotros div{
-    gap: 2em;
     justify-content: center;
     margin: 0 auto;
     max-width: 1000px;
   }
-  #sec-nosotros h2{
+  #sec-nosotros h3{
     text-align: center;
     font-weight: bold;
-    margin-top: 2.2em;
+    margin: 2.2em 0 1em;
     text-transform: capitalize;
   }
 
+  .quienes-somos h3{
+    margin-top: 0!important;
+  }
   .compromisos{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 1em!important;
-    padding-top: 1em;
+    grid-template-rows: repeat(1, 1fr);
+    gap: .5em!important;
   }
-  .compromisos p{
+  article{
+    padding: 2em 1.5em;
+    background-color: var(--oscuro);
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1), 0 2px 4px rgba(0,0,0,0.06);
+    color: #ffffffc1;
+  }
+  article h4{
+    color: #fff;
+  }
+  article p{
     grid-column: span 2 / span 2;
   }
   .comp-icon{
@@ -176,7 +199,7 @@
     overflow-x: auto;
     scrollbar-width: none;
     -ms-overflow-style: none;
-    padding-bottom: 8em;
+    padding-bottom: 16em;
   }
   .carrusel::-webkit-scrollbar {
     display: none;
@@ -198,20 +221,45 @@
     to {translate: -100%;}
   }
 
+
+
+
   @media (max-width: 1100px){
     .bolsa img{
       max-height: 15em;
       padding: .2em;
     }
   }
-  @media (max-width: 767px){
+  @media (max-width:991px){
     .compromisos{
-      display: flex;
-      flex-direction: column;
-      gap: 0;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(2, 1fr);
     }
-    .compromisos h3{
+    article:last-child{
+      grid-column: span 2 / span 2;
+      max-height: 250px;
+    }
+    }
+  @media (max-width: 767px){
+    .carrusel{
+      padding-bottom: 12em;
+    }
+    .compromisos{
+      grid-template-columns: repeat(1, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+    }
+    article{
+      padding: 1.5em 1.2em;
+    }
+    article h3{
       margin-bottom: 0em;
+    }
+    article p{
+      font-size: 0.9em;
+    }
+    article:last-child{
+      grid-column: auto;
+      max-height: none;
     }
     .comp-icon{
       width: 20px;

@@ -1,6 +1,6 @@
 <template>
 
-  <div id="banner-cat">
+  <div class="banner">
     <h2>Catálogo</h2>
   </div>
 
@@ -24,31 +24,8 @@
 </template>
 
 <style scoped>
-  #banner-cat{
-    position: relative;
-    isolation: isolate;
-    text-align: center;
-    align-items: center;
-    justify-content: center;
-    height: 40vh;
-    display: flex;
-  }
-  #banner-cat::before{
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background: url(../../img/bolsas-fondo.png) bottom center / cover no-repeat;
-    filter: brightness(0.6);
-  }
-  #banner-cat h2{
-    position: relative;
-    margin: 0.8em 0 0;
-    color: #fff;
-    text-transform: uppercase;
-    font-weight: bold;
-    font-size: 6em;
-    font-family: "Bebas Neue", sans-serif;
+  .banner::before{
+    background: url(../../img/preview.webp) center center / cover no-repeat;
   }
   #sec-cat h3{
     margin: 0em 0 1.5em;

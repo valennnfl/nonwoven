@@ -11,7 +11,7 @@
       Tu navegador no soporta videos HTML5.
     </video>
     <div class="container-fluid ms-0 me-auto">
-      <h2>Bolsas personalizadas <br>para <span>tu negocio</span></h2>
+      <h2><span>Bolsas personalizadas</span> <br>para <span>tu negocio</span></h2>
       <p>Fabricamos bolsas personalizadas de tela TNT, combinando calidad, diseño y tecnología de impresión para llevar la identidad de tu negocio a cada producto.</p>
         <a
           class="whatsapp-quote"
@@ -29,7 +29,7 @@
   <section id="sec-inicio">
     <div id="bienvenida" class="container-fluid d-flex">
       <div>
-        <h2>Bienvenidos a <strong><em>NonWoven</em></strong></h2>
+        <h3>Bienvenidos a <strong><em>NonWoven</em></strong></h3>
         <div v-html="intro"></div>
         <RouterLink class="btn-link" to="/nosotros" exact-active-class="active">
           Más sobre nosotros
@@ -69,17 +69,32 @@
   #inicio div{
     max-width: 1000px;
     padding-left: 3em;
+    animation: fade-right 0.5s;;
+  }
+  @keyframes fade-right{
+    0%{
+      opacity: 0;
+      transform: translateX(-30px);
+    }
+    100%{
+      opacity: 1;
+      transform: translateX(0px);
+    }
   }
   #inicio h2{
     color: #fff;
     font-weight: bolder;
-    font-size: 3em;
+    font-size: 6em;
     text-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
-    font-family: "Signal W01 No 4", sans-serif;
+    font-family: "Bebas Neue", sans-serif;
     text-transform: uppercase;
     margin-bottom: 0.2em;
+    line-height: 1em;
   }
-  #inicio h2 span{
+  #inicio h2 span:first-child{
+    color: var(--verde-claro);
+  }
+  #inicio h2 span:last-child{
     font-style: italic;
   }
   .video-fondo {
@@ -260,6 +275,16 @@
 
 
   @media (max-width: 767px){
+    #inicio{
+      height: 60vh;
+    }
+    #inicio h2{
+      font-size: 4.5em;
+    }
+    #bienvenida h2{
+      text-align: center;
+      margin: 1em 0 1em;
+    }
     #sec-inicio #bienvenida img{
       display: none;
     }
@@ -271,11 +296,8 @@
     }
   }
   @media (max-width: 576px){
-    #inicio{
-      height: 50vh;
-    }
     #inicio h2{
-      font-size: 1.8em;
+      font-size: 3.5em;
     }
     .catalogo-btn, .whatsapp-quote{
       padding: 0.8rem 1rem;

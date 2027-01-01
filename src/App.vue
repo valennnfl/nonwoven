@@ -1,6 +1,6 @@
 <script setup>
   import { useRoute } from 'vue-router'
-  import { computed, onMounted, onUnmounted } from 'vue'
+  import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 
   import houseIcon from 'bootstrap-icons/icons/house-fill.svg?raw'
   import bagIcon from 'bootstrap-icons/icons/bag-fill.svg?raw'
@@ -13,6 +13,20 @@
 
   const route = useRoute()
   const esCatalogo = computed(() => route.matched.some(record => record.path === '/catalogo'))
+  const navbarSombreada = ref(false)
+
+  function actualizarSombraNavbar() {
+    const banner = document.querySelector(route.path === '/' ? '#inicio' : '.banner')
+    const navbar = document.querySelector('nav.navbar')
+
+    if (!banner || !navbar) {
+      navbarSombreada.value = false
+      return
+    }
+
+    navbarSombreada.value =
+      banner.getBoundingClientRect().bottom <= navbar.getBoundingClientRect().bottom
+  }
 
 function toggleNavbar() {
   const navbar = document.querySelector('#navbarNav')
@@ -55,16 +69,26 @@ function seleccionarSeccion(path) {
   }
   onMounted(() => {
     document.addEventListener('click', cerrarNavbar)
+    window.addEventListener('scroll', actualizarSombraNavbar, { passive: true })
+    window.addEventListener('resize', actualizarSombraNavbar)
+    actualizarSombraNavbar()
   })
   onUnmounted(() => {
     document.removeEventListener('click', cerrarNavbar)
+    window.removeEventListener('scroll', actualizarSombraNavbar)
+    window.removeEventListener('resize', actualizarSombraNavbar)
+  })
+
+  watch(() => route.path, async () => {
+    await nextTick()
+    actualizarSombraNavbar()
   })
 </script>
 
 
 <template>
 
-  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <nav class="navbar navbar-expand-lg bg-body-tertiary" :class="{ 'navbar--scrolled': navbarSombreada }">
     <div class="container-fluid">
       <h1>NonWoven</h1>
       <button class="navbar-toggler" type="button" @click="toggleNavbar"
@@ -169,7 +193,7 @@ function seleccionarSeccion(path) {
   }
   nav.bg-body-tertiary {
       background-color: transparent !important;
-      padding: 12px .5em;
+      padding: 0px .5em 12px;
   }
   nav.bg-body-tertiary::before {
     content: "";
@@ -182,17 +206,21 @@ function seleccionarSeccion(path) {
     mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
     -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
   }
-  nav .container-fluid{
+  nav .container-fluid {
     position: relative;
     z-index: 1;
     background-color: var(--claro) !important;
-    box-shadow: 0 0px 20px rgba(31, 25, 50, 0.2);
+    transition: box-shadow 180ms ease;
     width: 100%;
     max-width: 1500px;
     margin: 0 auto;
-    border-radius: 35px;
+
+    border-radius: 0 0 35px 35px;
     padding: 4px 25px;
     min-height: 60px;
+  }
+  nav.navbar--scrolled .container-fluid{
+    box-shadow: 0 0 20px rgba(31, 25, 50, 0.2);
   }
   #navbarNav ul{
     gap: 0.5em;
@@ -368,7 +396,7 @@ function seleccionarSeccion(path) {
       margin: 1em 0 0;
     }
     nav .container-fluid{
-      padding: 8px 25px;
+      padding: 7px 25px;
     }
     #navbarNav .nav-item{
       display: flex;
