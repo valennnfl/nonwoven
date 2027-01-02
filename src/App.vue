@@ -2,7 +2,7 @@
   import { useRoute } from 'vue-router'
   import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 
-  import houseIcon from 'bootstrap-icons/icons/house-fill.svg?raw'
+  import houseIcon from 'bootstrap-icons/icons/house-door-fill.svg?raw'
   import bagIcon from 'bootstrap-icons/icons/bag-fill.svg?raw'
   import peopleIcon from 'bootstrap-icons/icons/people-fill.svg?raw'
   import whatsappIcon from 'bootstrap-icons/icons/whatsapp.svg?raw'
@@ -201,10 +201,10 @@ function seleccionarSeccion(path) {
     inset: 0;
     z-index: 0;
     pointer-events: none;
-    backdrop-filter: blur(12px);
+    /* backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
-    -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 100%); */
   }
   nav .container-fluid {
     position: relative;
@@ -220,10 +220,10 @@ function seleccionarSeccion(path) {
     min-height: 60px;
   }
   nav.navbar--scrolled .container-fluid{
-    box-shadow: 0 0 20px rgba(31, 25, 50, 0.2);
+    box-shadow: 0 0 20px rgba(31, 25, 50, 0.35);
   }
   #navbarNav ul{
-    gap: 0.5em;
+    gap: 1em;
     text-align: right;
   }
   #navbarNav a{
@@ -232,7 +232,8 @@ function seleccionarSeccion(path) {
       align-items: center;
       justify-content: center;
       gap: 0.5rem;
-      width: 180px;
+      padding: 8px 16px;
+      width: auto;
       text-align: center;
       border-radius: 999px;
       margin: 0 auto;

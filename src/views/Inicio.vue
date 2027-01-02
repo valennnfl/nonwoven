@@ -12,7 +12,7 @@
     </video>
     <div class="container-fluid ms-0 me-auto">
       <h2><span>Bolsas personalizadas</span> <br>para <span>tu negocio</span></h2>
-      <p>Fabricamos bolsas personalizadas de tela TNT, combinando calidad, diseño y tecnología de impresión para llevar la identidad de tu negocio a cada producto.</p>
+      <p>Vendemos telas y fabricamos bolsas personalizadas de tela TNT, combinando calidad, diseño y tecnología de impresión para llevar la identidad de tu negocio a cada producto.</p>
         <a
           class="whatsapp-quote"
           href="https://api.whatsapp.com/send/?phone=5491150518962&text=Hola%21+Quisiera+informaci%C3%B3n&type=phone_number&app_absent=0"
@@ -39,21 +39,39 @@
       <img src="../../img/preview.webp" alt="Vista Previa">
     </div>
 
-    <div id="entradas" class="container-sm d-flex">
-      <RouterLink class="entrada" to="/catalogo">
-        <div class="art-image">
-          <img src="../../img/bolsas-fondo.png" alt="Bolsas">
-          <img class="art-image__blur" src="../../img/bolsas-fondo.png" alt="" aria-hidden="true">
-        </div>
-        <h3>Bolsas <span class="link-icon" v-html="rightArrowIcon"></span></h3>
-      </RouterLink>
-      <RouterLink class="entrada" to="/catalogo/#telas">
-        <div class="art-image">
-          <img src="../../img/telas-fondo.png" alt="Telas">
-          <img class="art-image__blur" src="../../img/telas-fondo.png" alt="" aria-hidden="true">
-        </div>
-        <h3>Telas <span class="link-icon" v-html="rightArrowIcon"></span></h3>
-      </RouterLink>
+    <div id="guia" class="container-sm">
+      <h3 class="fw-bold text-center">¿Cómo hacer tu pedido de bolsas personalizadas?</h3>
+      <hr>
+
+      <div class="article-grid">
+        <article>
+          <h4><b>1.</b> Seleccionás las características de la bolsa</h4>
+          <ul>
+            <li>Medidas (<b>ancho</b> x <b>alto</b> x <b>base</b>)</li>
+            <li>Color de bolsa</li>
+            <li>Color de impresión</li>
+            <li>Una o dos caras de impresión</li>
+          </ul>
+        </article>
+        <article>
+          <h4><b>2.</b> Diseño y personalización</h4>
+          <p>Envianos tu diseño o logo (vectorizado), en formato .pdf, adobe illustrator, coreldraw. <br>En caso de no tener el diseño vectorizado, contamos con un equipo especializado para brindar asesoramiento, se cotiza según diseño. <br>Se puede agregar datos de tu negocio o empresa como redes sociales, dirección, código QR, - SIN CARGO</p>
+        </article>
+        <article>
+          <h4><b>3.</b> Realizamos una muestra digital</h4>
+        </article>
+        <article>
+          <h4><b>4.</b> Forma de pago</h4>
+          <p>Una vez que esté todo aprobado para iniciar en proceso de producción, solicitamos una seña del 50%, y saldo se puede abonar contra entrega.</p>
+        </article>
+        <article>
+          <h4><b>5.</b> Opciones de envío y retiro</h4>
+          <h5>Recibir compra</h5>
+          <p>Calculamos costos y tiempos segpun dirección</p>
+          <h5>Retirar compra</h5>
+          <p>Directo en fábrica en drías y horarios acordados</p>
+        </article>
+      </div>
     </div>
   </section>
 </template>
@@ -65,11 +83,12 @@
     isolation: isolate;
     overflow: hidden;
     height: 80vh;
+    min-height: 450px;
   }
   #inicio div{
     max-width: 1000px;
     padding-left: 3em;
-    animation: fade-right 0.5s;;
+    animation: fade-right 0.5s;
   }
   @keyframes fade-right{
     0%{
@@ -85,7 +104,6 @@
     color: #fff;
     font-weight: bolder;
     font-size: 6em;
-    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
     font-family: "Bebas Neue", sans-serif;
     text-transform: uppercase;
     margin-bottom: 0.2em;
@@ -122,6 +140,9 @@
 
   /* sección */
 
+  #sec-inicio>div{
+    max-width: 1000px;
+  }
   #sec-inicio #bienvenida{
     gap: 2em;
     justify-content: center;
@@ -158,82 +179,20 @@
     transform: translateX(4px);
   }
 
-  /* entradas */
-
-  #entradas{
-    max-width: 1150px;
-    margin-top: 6em;
-    gap: 1em;
-    justify-content: center;
+  #guia{
+    margin-top: 9em;
   }
-  #entradas .entrada{
-    position: relative;
-    display: flex;
-    align-items: flex-end;
-    justify-content: flex-end;
-    flex: 1 1 0;
-    min-width: 0;
-    border-radius: 2em;
-    border: none;
-    box-shadow: 5px 10px 20px rgba(31, 25, 50, 0.2);
-    overflow: hidden;
-    color: inherit;
-    text-decoration: none;
-    transition: transform 160ms ease, box-shadow 160ms ease;
-    aspect-ratio: 1/0.5;
+  .article-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 8px;
   }
-  #entradas .art-image{
-    position: absolute;
-    inset: 0;
-    z-index: 0;
+  .article-grid>article:nth-of-type(2){
+    grid-column: span 2 / span 2;
   }
-  #entradas .art-image img{
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-  #entradas .art-image > img:first-child{
-    filter: brightness(0.75);
-    transition: filter 160ms ease, transform 160ms ease;
-  }
-  #entradas .art-image .art-image__blur{
-    position: absolute;
-    inset: -12px;
-    width: calc(100% + 24px);
-    height: calc(100% + 24px);
-    filter: blur(20px) brightness(0.75);
-    transition: filter 160ms ease, transform 160ms ease;
-    mask-image: linear-gradient(to top, #000 0%, transparent 55%);
-    -webkit-mask-image: linear-gradient(to top, #000 0%, transparent 55%);
-    pointer-events: none;
-  }
-  #entradas .entrada h3{
-    position: relative;
-    z-index: 1;
-    display: flex;
-    align-items: center;
-    gap: 0.1em;
-    font-size: 1.8em;
-    margin: 1em 1em 0.5em;
-    /* font-family: "Signal W01 No 4", sans-serif; */
-    color: #fff;
-    width: fit-content;
-    white-space: nowrap;
-  }
-  /* #entradas .entrada:hover{
-    transform: translateY(-4px);
-  } */
-  #entradas .entrada:hover .art-image > img:first-child{
-    filter: brightness(1);
-    transform: scale(105%);
-  }
-  #entradas .entrada:hover .art-image .art-image__blur{
-    filter: blur(20px) brightness(1);
-    transform: scale(105%);
-  }
-  #entradas .entrada:focus-visible{
-    outline-offset: 4px;
+  article h5{
+    margin-bottom: 8px;
   }
 
   /* wsp */
@@ -291,8 +250,29 @@
     #inicio div{
       padding-left: 1em !important;
     }
-    #entradas{
-      margin-top: 3em;
+    .article-grid{
+      grid-template-columns: repeat(5, 1fr);
+      grid-template-rows: repeat(3, auto);
+    }
+    .article-grid>article:nth-of-type(1){
+      grid-column: span 2 / span 2;
+    }
+    .article-grid>article:nth-of-type(2){
+      grid-column: span 3 / span 3;
+      grid-column-start: 3;
+    }
+    .article-grid>article:nth-of-type(3){
+      grid-column: span 5 / span 5;
+      grid-row-start: 2;
+    }
+    .article-grid>article:nth-of-type(4){
+      grid-column: span 3 / span 3;
+      grid-row-start: 3;
+    }
+    .article-grid>article:nth-of-type(5){
+      grid-column: span 2 / span 2;
+      grid-column-start: 4;
+      grid-row-start: 3;
     }
   }
   @media (max-width: 576px){
@@ -303,16 +283,9 @@
       padding: 0.8rem 1rem;
       font-size: 0.95rem;
     }
-    #entradas{
+    .article-grid{
+      display: flex;
       flex-direction: column;
-    }
-    #entradas .entrada{
-      flex: none;
-      width: 100%;
-      margin: 0 auto;
-    }
-    #entradas .entrada h3{
-      font-size: 1.2em;
     }
   }
 </style>

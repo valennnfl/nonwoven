@@ -5,7 +5,7 @@
   padding: 0;
 }
 :root{
-  --claro: #ECF0EF;
+  --claro: #f5f7f7;
   --oscuro: #0e161a;
   --gris: #52525c;
   --verde-claro: #CEF17B;
@@ -19,12 +19,20 @@ html {
   scrollbar-width: thin;
   scrollbar-color: var(--verde-oscuro) #ECF0EF;
 }
-
 body{
   background-color: var(--claro);
   color: var(--gris);
   font-family: "Nunito Sans", sans-serif !important;
   overflow-x: hidden;
+}
+article{
+  padding: 2em 1.5em;
+  border: 1px solid #c8ccc9;
+  border-radius: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1), 0 2px 4px rgba(0,0,0,0.06);
+}
+hr{
+  margin-bottom: 3em;
 }
 
 /* banner */
@@ -33,10 +41,12 @@ body{
   isolation: isolate;
   text-align: center;
   align-items: center;
-  justify-content: center;
+  justify-content: right;
   height: 35vh;
+  min-height: 250px;
   display: flex;
   margin: 60px .5em .5em;
+  overflow-x: clip;
 }
 .banner::before{
   content: "";
@@ -46,21 +56,32 @@ body{
   filter: brightness(0.6);
   background-position: center center;
   border-radius: 20px;
-  box-shadow: 0 4px 6px rgba(0,0,0,0.1), 0 2px 4px rgba(0,0,0,0.06);
 }
 .banner h2{
   position: relative;
   margin: 0;
+  padding-right: 1em;
   color: #fff;
   text-transform: uppercase;
   font-weight: bold;
   font-size: 6em;
   font-family: "Bebas Neue", sans-serif;
+  animation: fade-left 0.5s;
 }
+@keyframes fade-left{
+    0%{
+      opacity: 0;
+      transform: translateX(30px);
+    }
+    100%{
+      opacity: 1;
+      transform: translateX(0px);
+    }
+  }
 
 /* secciones */
 section{
-  padding: 8em 0;
+  padding: 8em 0 12em;
   scroll-margin-top: 120px;
 }
 
@@ -75,5 +96,6 @@ h2, h3, h4, h5, h6{
   }
   .banner h2{
     font-size: 4em;
+    padding-right: .5em;
   }
 }
